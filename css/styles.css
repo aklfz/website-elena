@@ -1,0 +1,143 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background: linear-gradient(to bottom, #fbfff9, #dbedd9);
+    background-attachment: fixed;
+    margin: 0;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+/* set main to rest of space */
+main {
+    flex: 1;
+}
+
+/* Size for brand */
+nav .navbar-brand
+{
+    font-size: xx-large;
+}
+
+/* navbar */
+nav .navbar-brand .green
+{
+    color: green;
+}
+.navbar-custom {
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 0.3rem 1rem;
+}
+.navbar-nav .nav-link.active {
+    font-weight: 700;
+    color: grey;
+    border-bottom: 2px solid grey;
+}
+
+/* left vertical line for each nav item */
+.navbar-nav .nav-item {
+    border-left: 1px solid #ccc;
+    padding: 0 10px; /* Abstand zum Text */
+}
+
+/* left vertical line left of the first nav tem */
+.navbar-nav .nav-item:first-child {
+    border-left: 1px solid #ccc;
+}
+/* right vertical line right of the last nav item */
+.navbar-nav .nav-item:last-child {
+    border-right: 1px solid #ccc;
+}
+
+/* Left align */
+.left-align {
+    text-align: left;
+}
+
+/* Right align */
+.right-align {
+    text-align: right;
+}
+
+/* Heading align */
+h1 {
+    text-align: left;
+}
+h2 {
+    text-align: left;
+}
+
+/* Heading margin */
+h1 {
+    margin-bottom: 20px;
+}
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Heading colors */
+h1 {
+    color: green;
+}
+h2 {
+    color: green;
+}
+h3 {
+    color: green;
+}
+
+/* risk rating colors */
+.risk-no-risk {
+    background-color: #acf7aede !important;
+}
+.risk-low {
+    background-color: #fced4380 !important;
+}
+.risk-medium {
+    background-color: rgb(255, 206, 114) !important;
+}
+.risk-high {
+    background-color: #fe646480 !important;
+}
+.risk-unknown {
+    background-color: rgb(185, 185, 185) !important;
+}
+
+/* checkboxes */
+input[type="checkbox"] {
+    accent-color: green !important;
+    width: 18px;
+    height: 18px;
+    cursor: pointer; /* makes nice mouse cursor */
+}
+
+/* checkboxes disabled */
+input[type="checkbox"]:disabled {
+    cursor: not-allowed;
+}
+
+/* radio buttons */
+input[type="radio"] {
+    accent-color: green !important;
+    width: 18px;
+    height: 18px;
+    cursor: pointer; /* makes nice mouse cursor */
+}
+
+/* buttons */
+.btn-primary {
+    background-color: rgb(100, 140, 100);
+    border-color: rgb(79, 111, 79);
+}
+.btn-primary:hover {
+    background-color: rgb(73, 106, 73);
+}
+.btn-primary:active {
+    background-color: rgb(73, 106, 73) !important;
+}
